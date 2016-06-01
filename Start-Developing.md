@@ -20,10 +20,37 @@ Step 5. Install smartfox libraries to apache maven
 
 Because smartfox hasn't deployed their libraries to maven central so we need install it from local. We need install two libraries are sfs2x.jar and sfs2x-core.jar. To install them you need open terminal and input two command:
 
-```java
+```bash
 mvn install:install-file "-DgroupId=com.smartfoxserver" "-DartifactId=sfs2x-core" "-Dversion=2.9.0" "-Dpackaging=jar" "-Dfile=path_to_sfs2x-core.jar"
 ```
-```java
+```bash
 mvn install:install-file "-DgroupId=com.smartfoxserver" "-DartifactId=sfs2x-v2" "-Dversion=2.9.0" "-Dpackaging=jar" "-Dfile=path_to_sfs2x.jar"
-``
+```
+
+Step 6. Add dependencies to pom file
+
+After install smartfox libraries, you need add them and [ezyfox] (https://github.com/youngmonkeys/ezyfox-core) to pom file like this:
+
+```xml
+<dependency>
+	<groupId>com.tvd12</groupId>
+	<artifactId>ezyfox-sfs2x</artifactId>
+	<version>1.0.0</version>
+</dependency>
+<dependency>
+	<groupId>com.tvd12</groupId>
+	<artifactId>ezyfox-core</artifactId>
+	<version>1.0.1</version>
+</dependency>
+<dependency>
+	<groupId>com.smartfoxserver</groupId>
+	<artifactId>sfs2x-v2</artifactId>
+	<version>2.9.0</version>
+</dependency>
+<dependency>
+	<groupId>com.google.guava</groupId>
+	<artifactId>guava</artifactId>
+	<version>19.0</version>
+</dependency>
+```
 
