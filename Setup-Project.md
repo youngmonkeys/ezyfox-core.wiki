@@ -53,4 +53,4 @@ After install smartfox libraries, you need add them and [ezyfox] (https://github
 	<version>19.0</version>
 </dependency>
 ```
-After setup done, you can [start developing the application]
+After setup done, you can [start developing the application] (https://github.com/youngmonkeys/ezyfox-core/wiki/Start-Developing)
